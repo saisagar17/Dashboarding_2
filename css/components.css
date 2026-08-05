@@ -1,0 +1,294 @@
+.panel,.kpi-card,.select-control,.search-control,.button,.floating-card,.modal__card,.state{background:linear-gradient(135deg,var(--panel),rgba(12,15,18,.76));border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);backdrop-filter:blur(18px)}.panel{padding:18px}.panel h2{margin:0 0 12px;font-size:20px}.panel--hero{min-height:420px}.kpi-card{padding:22px 26px;display:flex;gap:18px;align-items:center;position:relative;overflow:hidden}.kpi-card:before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}.kpi-icon{font-size:42px;color:#fff}.kpi-label{color:var(--soft);font-size:15px}.kpi-value{font-size:42px;font-weight:800;letter-spacing:-.04em}.filter-bar{gap:12px;margin-bottom:16px}.select-control{height:58px;padding:8px 14px;color:var(--soft);display:flex;gap:10px;align-items:center}.select-control select{min-width:150px;background:transparent;color:var(--text);border:0;outline:0;font:inherit}.select-control option{background:#111820}.search-control{position:telative; display: flex; align-items: center; height: 58px; flex:1; min-width: 280px; padding: 0 18px;}.search-control input{width:100%;background:transparent;border:0;outline:0;color:var(--text);font:inherit}.button{height:58px;padding:0 24px;color:var(--text);font:700 16px var(--font);cursor:pointer}.button--primary{background:#fff;color:#111}.badge{border:1px solid var(--line-strong);border-radius:10px;padding:13px 24px}.refresh-time{color:var(--muted)}.drilldown-grid{display:grid;grid-template-columns:1fr 1.35fr 1fr 1.2fr;gap:14px}.metric-list,.topic-table{width:100%;border-collapse:collapse}.topic-table td,.topic-table th{border-bottom:1px solid var(--line);padding:10px;text-align:left}.state{padding:18px;margin-bottom:16px}.spinner{width:28px;height:28px;border:3px solid var(--line);border-top-color:#fff;border-radius:50%;animation:spin 1s linear infinite}.state--loading{display:flex;gap:12px;align-items:center}.floating-card{position:fixed;right:28px;top:212px;width:min(520px,calc(100vw - 40px));max-height:65vh;overflow:auto;padding:16px;z-index:5}.result{padding:12px;border-bottom:1px solid var(--line)}mark{background:#fff;color:#111;border-radius:4px;padding:0 2px}.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:grid;place-items:center;z-index:10}.modal__card{width:min(900px,92vw);max-height:82vh;overflow:auto;padding:24px;position:relative}.modal__close{position:absolute;right:14px;top:10px;background:transparent;color:#fff;border:0;font-size:32px}.app-footer{justify-content:space-between;color:var(--muted);border:1px solid var(--line);border-radius:12px;padding:13px 18px;margin-top:10px}@keyframes spin{to{transform:rotate(360deg)}}
+/* ==========================================================
+                TEAM DRILLDOWN V2
+========================================================== */
+
+.team-drilldown{
+
+    width:100%;
+
+}
+
+.team-header{
+
+    margin-bottom:18px;
+
+}
+
+.team-header h2{
+
+    margin:0;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.team-header span{
+
+    color:#9aa0a6;
+
+    font-size:15px;
+
+    font-weight:400;
+
+}
+
+.team-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:16px;
+
+}
+
+.team-card{
+
+    background:#15181d;
+
+    border:1px solid #2b3037;
+
+    border-radius:12px;
+
+    padding:16px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    min-height:260px;
+
+}
+
+.team-card:hover{
+
+    border-color:#5f6368;
+
+}
+
+.team-card h3{
+
+    margin:0 0 12px;
+
+    font-size:15px;
+
+    color:#ffffff;
+
+}
+
+/* ==========================================================
+                    STATUS SUMMARY
+========================================================== */
+
+.status-summary{
+
+    margin-top:12px;
+
+}
+
+.status-summary div{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:8px 0;
+
+    border-bottom:1px solid #2b3037;
+
+}
+
+.status-summary div:last-child{
+
+    border-bottom:none;
+
+}
+
+.status-summary span{
+
+    color:#9aa0a6;
+
+    font-size:13px;
+
+}
+
+.status-summary strong{
+
+    color:#ffffff;
+
+    font-size:15px;
+
+    font-weight:700;
+
+}
+
+/* ==========================================================
+                    MINI TABLE
+========================================================== */
+
+.mini-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    flex:1;
+
+}
+
+.mini-table th{
+
+    text-align:left;
+
+    padding:8px 4px;
+
+    color:#9aa0a6;
+
+    border-bottom:1px solid #2b3037;
+
+    font-size:12px;
+
+}
+
+.mini-table td{
+
+    padding:8px 4px;
+
+    border-bottom:1px solid #2b3037;
+
+    font-size:13px;
+
+}
+
+.more-topics{
+
+    margin-top:10px;
+
+    text-align:center;
+
+    color:#9aa0a6;
+
+    font-size:12px;
+
+}
+
+/* ==========================================================
+                    VALUE SUMMARY
+========================================================== */
+
+.metric-large{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    margin-top:12px;
+
+}
+
+.metric-label{
+
+    text-align:center;
+
+    color:#9aa0a6;
+
+    margin-bottom:12px;
+
+}
+
+#teamTopics{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+#teamStatusChart{
+
+    flex:1;
+
+    width:100%;
+
+    min-height:150px;
+
+}
+
+#teamValueCurve{
+
+    flex:1;
+
+    width:100%;
+
+    min-height:180px;
+
+}
+
+#teamValueSummary{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.status-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:10px;
+
+    font-size:13px;
+
+}
+
+.status-row div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.status-color{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:3px;
+
+    display:inline-block;
+
+}
+
+.status-color.wip{
+
+    background:#ffffff;
+
+}
+
+.status-color.completed{
+
+    background:#A8ADB7;
+
+}
